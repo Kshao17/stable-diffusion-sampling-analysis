@@ -25,9 +25,9 @@ and how inference settings affect image quality and runtime.
 
 ### Denoising trajectory
 
-![Car trajectory](results/traj_car.png)
+![Car trajectory](traj_car.png)
 
-![Cats trajectory](results/traj_cats.png)
+![Cats trajectory](traj_cats.png)
 
 In these trajectories, the main objects became recognizable around step index 20, while secondary
 elements and fine texture appeared in later steps. Both examples also show a counting error that
@@ -36,9 +36,9 @@ two cats and one dog.
 
 ### Guidance scale
 
-![Statue, CFG 3.0 vs 15.0](results/cfg_statue.png)
+![Statue, CFG 3.0 vs 15.0](cfg_statue.png)
 
-![Tile sphere, CFG 3.0 vs 15.0](results/cfg_sphere.png)
+![Tile sphere, CFG 3.0 vs 15.0](cfg_sphere.png)
 
 | Aspect | CFG 3.0 | CFG 15.0 |
 | --- | --- | --- |
